@@ -129,7 +129,7 @@ if (isset($_GET['myip'])) {
 
 }
 
-// TODO: Logic for type vs IP (i.e. AAAA vs 192.168.0.1)
+// TODO: Logic for type vs IP (i.e. AAAA vs 203.0.113.1)
 if (isset($_GET['type']) && ($_GET['type'] === 'A' || $_GET['type'] === 'AAAA')) {
 
     // TODO: Filter
